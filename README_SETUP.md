@@ -29,7 +29,7 @@ npm run build      # чистая статика в папку dist/
 | `email` | email для обращений по персональным данным |
 | `whatsappEnabled` | `true`, если нужна кнопка WhatsApp |
 
-Цены калькулятора — `src/data/pricing.ts` (сейчас стоят примерные цифры). Ответы FAQ с пометкой «ПРИМЕР» — `src/components/Faq.tsx`.
+Цены «от» — `src/data/pricing.ts` (сейчас средние по рынку СПб, источники в комментарии). Ответы FAQ с пометкой «ПРИМЕР» — `src/components/Faq.tsx`.
 
 ## 3. Заявки в Telegram (бесплатно)
 

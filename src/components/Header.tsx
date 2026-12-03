@@ -5,7 +5,7 @@ import { btn } from './ui'
 const nav = [
   ['#services', 'Услуги'],
   ['#works', 'До и После'],
-  ['#calculator', 'Калькулятор'],
+  ['#prices', 'Цены'],
   ['#about', 'О мастере'],
   ['#faq', 'Вопросы'],
 ]

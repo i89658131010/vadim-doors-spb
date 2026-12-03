@@ -3,7 +3,7 @@ import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { BeforeAfter } from './components/BeforeAfter'
 import { Services } from './components/Services'
-import { Calculator } from './components/Calculator'
+import { Prices } from './components/Prices'
 import { About } from './components/About'
 import { Faq } from './components/Faq'
 import { Contacts } from './components/Contacts'
@@ -17,16 +17,16 @@ export default function App() {
   const openPolicy = useCallback((tab: 'policy' | 'consent' = 'policy') => setPolicy({ open: true, tab }), [])
   const closeLead = useCallback(() => setLead((l) => ({ ...l, open: false })), [])
   const closePolicy = useCallback(() => setPolicy((p) => ({ ...p, open: false })), [])
-  const toCalc = () => document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth' })
+  const toPrices = () => document.getElementById('prices')?.scrollIntoView({ behavior: 'smooth' })
 
   return (
     <>
       <Header onLead={() => setLead({ open: true, prefill: '' })} />
       <main>
-        <Hero onCalc={toCalc} />
+        <Hero onCalc={toPrices} />
         <BeforeAfter />
         <Services />
-        <Calculator onSend={(s) => setLead({ open: true, prefill: s })} />
+        <Prices onLead={() => setLead({ open: true, prefill: '' })} />
         <About />
         <Faq />
         <Contacts onPolicy={() => openPolicy()} />

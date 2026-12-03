@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Calculator, Phone, X } from 'lucide-react'
+import { Phone, Wallet, X } from 'lucide-react'
 import { LeadForm } from './LeadForm'
 import { PolicyText, ConsentText } from './Legal'
 import { SITE } from '../config'
@@ -57,7 +57,7 @@ export function LeadModal({ open, onClose, prefill, onPolicy }: { open: boolean;
   return (
     <Modal open={open} onClose={onClose} title={prefill ? 'Отправить расчёт Вадиму' : 'Вызвать на замер'}>
       <p className="mb-5 text-muted">Оставьте телефон, я перезвоню и уточню детали. Замер и консультация бесплатно (ПРИМЕР — уточнить у Вадима).</p>
-      <LeadForm key={prefill + String(open)} idPrefix="modal" source={prefill ? 'calculator' : 'modal'} initialComment={prefill} onPolicy={onPolicy} />
+      <LeadForm key={prefill + String(open)} idPrefix="modal" source="modal" initialComment={prefill} onPolicy={onPolicy} />
     </Modal>
   )
 }
@@ -131,8 +131,8 @@ export function MobileBar() {
       <a href={SITE.phoneHref} className="flex min-h-[60px] items-center justify-center gap-2 bg-oak text-[15px] font-semibold text-white">
         <Phone strokeWidth={1.5} className="h-5 w-5" /> Позвонить
       </a>
-      <a href="#calculator" className="flex min-h-[60px] items-center justify-center gap-2 bg-sun text-[15px] font-semibold text-ink">
-        <Calculator strokeWidth={1.5} className="h-5 w-5" /> Рассчитать цену
+      <a href="#prices" className="flex min-h-[60px] items-center justify-center gap-2 bg-sun text-[15px] font-semibold text-ink">
+        <Wallet strokeWidth={1.5} className="h-5 w-5" /> Цены
       </a>
     </div>
   )

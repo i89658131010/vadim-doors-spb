@@ -1,30 +1,22 @@
 // ============================================================
-//  ЦЕНЫ ДЛЯ КАЛЬКУЛЯТОРА
+//  ЦЕНЫ «ОТ» (рубли)
 // ============================================================
-//  ВНИМАНИЕ: цифры ниже — ПРИМЕРНЫЕ ЗАГЛУШКИ, Вадим их не утверждал.
-//  Замените на свои реальные цены (в рублях).
+//  Ориентир по рынку СПб, собран 03.12.2026 по открытым прайсам:
+//   - spb.gor-master.ru/ustanovka-dverei (одностворчатая от 2500, двустворчатая от 3000,
+//     арка от 2500, доборы от 400, демонтаж от 490)
+//   - ploskostspb.ru/tsena-na-ustanovku-dverej (распашная 3200, двустворчатая 7560,
+//     купе 7260, Invisible 7900, добор 1800, замок 840, скрытые петли 900)
+//   - spb.100dv.ru (дверь в комнату от 4783, раздвижная от 4783, инвизибл от 6908)
+//  Вадим, поправьте под свои реальные цены.
 // ============================================================
 
-export type DoorType = 'standard' | 'invisible' | 'sliding' | 'double'
-
-export const doorTypes: { id: DoorType; label: string; hint: string; price: number }[] = [
-  { id: 'standard', label: 'Стандартная', hint: 'распашная, одно полотно', price: 3500 },
-  { id: 'invisible', label: 'Скрытая Invisible', hint: 'в плоскость со стеной', price: 8000 },
-  { id: 'sliding', label: 'Раздвижная', hint: 'купе, пенал, книжка', price: 6000 },
-  { id: 'double', label: 'Двустворчатая', hint: 'два полотна, портал', price: 7000 },
+export const prices: { title: string; from: number; note?: string }[] = [
+  { title: 'Распашная межкомнатная дверь', from: 3000, note: 'коробка, полотно, наличники' },
+  { title: 'Скрытая дверь Invisible', from: 7000 },
+  { title: 'Раздвижная дверь, купе, пенал', from: 5000 },
+  { title: 'Двустворчатая дверь', from: 5000 },
+  { title: 'Арка или портал', from: 2500 },
+  { title: 'Добор', from: 800, note: 'за комплект на дверь' },
+  { title: 'Врезка замка или скрытых петель', from: 800 },
+  { title: 'Демонтаж старой двери', from: 500 },
 ]
-
-export type OptionId = 'extensions' | 'dismantle' | 'hardware' | 'trim'
-
-// Цена за одну дверь
-export const options: { id: OptionId; label: string; price: number }[] = [
-  { id: 'extensions', label: 'Установка доборов', price: 1200 },
-  { id: 'dismantle', label: 'Демонтаж старой двери', price: 800 },
-  { id: 'hardware', label: 'Врезка скрытых петель / магнитного замка', price: 1500 },
-  { id: 'trim', label: 'Подрезка полотна', price: 700 },
-]
-
-// Доплата за выезд в Ленинградскую область (один раз на заказ)
-export const regionSurcharge = 1500
-
-export const MAX_DOORS = 10

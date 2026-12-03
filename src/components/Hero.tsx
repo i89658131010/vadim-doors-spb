@@ -78,7 +78,7 @@ export function Hero({ onCalc }: { onCalc: () => void }) {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <button onClick={onCalc} className={btn.dark}>
-              Рассчитать стоимость
+              Узнать цены
             </button>
             <a href={SITE.phoneHref} className={btn.line}>
               <Phone strokeWidth={1.5} className="h-[18px] w-[18px]" /> Позвонить Вадиму

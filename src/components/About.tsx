@@ -1,12 +1,4 @@
-import { Brush, Ruler, ShieldCheck, Sofa } from 'lucide-react'
 import { Portrait, Wrap } from './ui'
-
-const standard = [
-  { icon: Sofa, title: 'Защита полов и мебели', text: 'Застилаю пол и закрываю мебель плёнкой до начала работ.' },
-  { icon: Ruler, title: 'Точность врезки', text: 'Петли и замки врезаю фрезером по шаблонам, без сколов.' },
-  { icon: Brush, title: 'Уборка за собой', text: 'Пилю с пылесосом, вывожу упаковку и обрезки.' },
-  { icon: ShieldCheck, title: 'Честная гарантия', text: 'Если что-то разладилось по моей вине, приеду и исправлю бесплатно.' },
-]
 
 export function About() {
   return (
@@ -27,18 +19,6 @@ export function About() {
               Двери ставлю больше 10 лет. Работаю один, без бригад: кто приехал на замер, тот и монтирует. Езжу по всему Петербургу и области. Фрезер, торцовочная пила и строительный пылесос, поэтому после меня чисто.
             </p>
             <p>Лишнего не навязываю. Если двери ещё не куплены, помогу выбрать модель и фурнитуру под ваш проём.</p>
-          </div>
-          <h3 className="mt-10 text-lg font-semibold">Мой стандарт работы</h3>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2">
-            {standard.map(({ icon: Icon, title, text }) => (
-              <div key={title} className="flex gap-4 rounded-2xl bg-stone p-5">
-                <Icon strokeWidth={1.5} className="h-6 w-6 shrink-0 text-oak" />
-                <div>
-                  <p className="font-medium">{title}</p>
-                  <p className="mt-1 text-[15px] text-muted">{text}</p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </Wrap>
