@@ -5,7 +5,6 @@ import { BeforeAfter } from './components/BeforeAfter'
 import { Services } from './components/Services'
 import { Calculator } from './components/Calculator'
 import { About } from './components/About'
-import { Process } from './components/Process'
 import { Faq } from './components/Faq'
 import { Contacts } from './components/Contacts'
 import { Footer } from './components/Footer'
@@ -29,7 +28,6 @@ export default function App() {
         <Services />
         <Calculator onSend={(s) => setLead({ open: true, prefill: s })} />
         <About />
-        <Process />
         <Faq />
         <Contacts onPolicy={() => openPolicy()} />
       </main>

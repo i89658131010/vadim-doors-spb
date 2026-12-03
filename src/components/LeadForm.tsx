@@ -48,10 +48,10 @@ export function LeadForm({
           key="ok"
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          className="border border-line bg-white p-6"
+          className="rounded-2xl border border-line bg-white p-6"
           role="status"
         >
-          <div className="mb-4 flex h-11 w-11 items-center justify-center bg-pine text-ivory">
+          <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-mint text-white">
             <Check strokeWidth={1.5} />
           </div>
           <p className="text-xl font-semibold tracking-tight">Спасибо, {name.trim().split(' ')[0]}!</p>

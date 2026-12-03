@@ -38,7 +38,7 @@ function Compare({ c }: { c: PortfolioCase }) {
   return (
     <div
       ref={box}
-      className="relative aspect-[4/3] w-full cursor-ew-resize select-none overflow-hidden border border-line bg-stone"
+      className="relative aspect-[4/3] w-full cursor-ew-resize select-none overflow-hidden rounded-3xl bg-stone"
       style={{ touchAction: 'pan-y' }}
       onPointerDown={down}
       onPointerMove={move}
@@ -51,8 +51,8 @@ function Compare({ c }: { c: PortfolioCase }) {
       <div className="absolute inset-0" style={{ clipPath: `inset(0 0 0 ${pos}%)` }}>
         <Layer c={c} state="after" />
       </div>
-      <span className="absolute left-3 top-3 bg-ink/80 px-2.5 py-1 text-[13px] text-ivory">До<span className="hidden sm:inline"> · {c.beforeNote}</span></span>
-      <span className="absolute right-3 top-3 bg-ivory/90 px-2.5 py-1 text-[13px] text-ink">После<span className="hidden sm:inline"> · {c.afterNote}</span></span>
+      <span className="absolute left-3 top-3 rounded-full bg-ink px-3 py-1 text-[13px] font-medium text-white">До<span className="hidden sm:inline"> · {c.beforeNote}</span></span>
+      <span className="absolute right-3 top-3 rounded-full bg-sun px-3 py-1 text-[13px] font-medium text-ink">После<span className="hidden sm:inline"> · {c.afterNote}</span></span>
       <div className="absolute inset-y-0 w-px bg-white shadow-[0_0_0_1px_rgba(26,25,24,0.25)]" style={{ left: `${pos}%` }}>
         <button
           type="button"
@@ -62,13 +62,13 @@ function Compare({ c }: { c: PortfolioCase }) {
           aria-valuemax={100}
           aria-valuenow={Math.round(pos)}
           onKeyDown={key}
-          className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-white text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-oak"
+          className="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-white bg-oak text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-oak"
         >
           <MoveHorizontal strokeWidth={1.5} className="h-5 w-5" />
         </button>
       </div>
       {!c.before && (
-        <span className="absolute bottom-3 left-3 bg-white/90 px-2 py-1 text-[12px] text-muted">Схема вместо фото</span>
+        <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-[12px] text-muted">Схема вместо фото</span>
       )}
     </div>
   )
@@ -78,12 +78,11 @@ export function BeforeAfter() {
   const [i, setI] = useState(0)
   const c = portfolio[i]
   return (
-    <section id="works" className="scroll-mt-20 py-16 md:py-24">
+    <section id="works" className="scroll-mt-20 py-14 md:py-20">
       <Wrap>
         <SectionHead
           kicker="Работы до и после"
-          title="Потяните ползунок и сравните проём до и после монтажа"
-          text="Четыре типовые задачи, с которыми ко мне обращаются в Петербурге и области. Под каждой: что было, сколько заняло и что именно сделано."
+          title="Потяните ползунок: проём до и после монтажа"
         />
         <div className="-mx-4 mb-6 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0" role="tablist">
           {portfolio.map((p, k) => (
@@ -92,7 +91,7 @@ export function BeforeAfter() {
               role="tab"
               aria-selected={k === i}
               onClick={() => setI(k)}
-              className={`min-h-[44px] shrink-0 border px-4 text-[15px] transition-colors ${k === i ? 'border-pine bg-pine text-ivory' : 'border-line bg-white text-ink hover:border-ink'}`}
+              className={`min-h-[44px] shrink-0 rounded-full border-2 px-4 text-[15px] font-medium transition-colors ${k === i ? 'border-ink bg-ink text-sun' : 'border-ink/15 bg-white text-ink hover:border-ink'}`}
             >
               {p.tab}
             </button>
@@ -125,7 +124,7 @@ export function BeforeAfter() {
                     <ul className="grid gap-2">
                       {c.done.map((d) => (
                         <li key={d} className="flex gap-3">
-                          <span className="mt-[10px] h-px w-3 shrink-0 bg-oak" />
+                          <span className="mt-[8px] h-2 w-2 shrink-0 rounded-full bg-oak" />
                           {d}
                         </li>
                       ))}

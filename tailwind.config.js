@@ -4,13 +4,16 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: '#F6F4F0',
-        stone: '#ECE8E1',
-        line: '#DFD9CE',
-        ink: '#1A1918',
-        muted: '#625E58',
-        oak: { DEFAULT: '#9A7049', dark: '#7F5A38' },
-        pine: '#242B27',
+        ivory: '#FFF9F0',
+        stone: '#FFEFD2',
+        line: '#EFDDC0',
+        ink: '#17181C',
+        muted: '#5A5550',
+        oak: { DEFAULT: '#E0451C', dark: '#C2370F' },
+        pine: '#123C3A',
+        sun: '#FFC22E',
+        sky: '#2D5BFF',
+        mint: '#14A38B',
       },
       fontFamily: {
         sans: ['"Golos Text"', 'system-ui', 'sans-serif'],

@@ -7,8 +7,8 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 body {
-  background: #f6f4f0;
-  color: #1a1918;
+  background: #fff9f0;
+  color: #17181c;
   font-family: 'Golos Text', system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.55;
@@ -16,8 +16,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 ::selection {
-  background: #9a7049;
-  color: #fff;
+  background: #ffc22e;
+  color: #17181c;
 }
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -47,17 +47,17 @@ body {
   height: 22px;
   margin-top: -10px;
   border-radius: 50%;
-  background: #242b27;
-  border: 4px solid #f6f4f0;
-  box-shadow: 0 0 0 1px #242b27;
+  background: #e0451c;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 1px #e0451c;
 }
 .range::-moz-range-thumb {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #242b27;
-  border: 4px solid #f6f4f0;
-  box-shadow: 0 0 0 1px #242b27;
+  background: #e0451c;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 1px #e0451c;
 }
 .range:focus-visible {
   outline: 2px solid #9a7049;

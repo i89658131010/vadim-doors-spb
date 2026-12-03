@@ -37,7 +37,7 @@ export function Modal({ open, onClose, title, children, wide = false }: { open: 
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 24, opacity: 0 }}
             transition={{ duration: 0.25, ease: [0.2, 0.7, 0.2, 1] }}
-            className={`max-h-[92svh] w-full overflow-y-auto bg-ivory pb-[env(safe-area-inset-bottom)] ${wide ? 'sm:max-w-3xl' : 'sm:max-w-xl'}`}
+            className={`max-h-[92svh] w-full overflow-y-auto rounded-t-3xl bg-ivory sm:rounded-3xl pb-[env(safe-area-inset-bottom)] ${wide ? 'sm:max-w-3xl' : 'sm:max-w-xl'}`}
           >
             <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-ivory/95 px-5 py-4 backdrop-blur-md sm:px-7">
               <p className="text-lg font-semibold tracking-tight">{title}</p>
@@ -103,7 +103,7 @@ export function CookieBanner({ onPolicy }: { onPolicy: () => void }) {
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 40, opacity: 0 }}
-          className="fixed inset-x-3 bottom-[calc(72px+env(safe-area-inset-bottom))] z-50 mx-auto flex max-w-2xl flex-wrap items-center gap-x-4 gap-y-2 border border-line bg-white px-4 py-3 text-[13px] text-muted md:bottom-5"
+          className="fixed inset-x-3 bottom-[calc(72px+env(safe-area-inset-bottom))] z-50 mx-auto flex max-w-2xl flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl border border-line bg-white px-4 py-3 text-[13px] text-muted md:bottom-5"
         >
           <p className="min-w-[14rem] flex-1">
             Сайт использует cookie, чтобы запомнить ваш выбор.{' '}
@@ -112,10 +112,10 @@ export function CookieBanner({ onPolicy }: { onPolicy: () => void }) {
             </button>
           </p>
           <div className="flex gap-2">
-            <button onClick={() => choose('accepted')} className="min-h-[40px] bg-pine px-4 text-sm text-ivory hover:bg-ink">
+            <button onClick={() => choose('accepted')} className="min-h-[40px] rounded-full bg-ink px-4 text-sm text-sun hover:bg-pine">
               Принять
             </button>
-            <button onClick={() => choose('declined')} className="min-h-[40px] border border-line px-4 text-sm text-ink hover:bg-stone">
+            <button onClick={() => choose('declined')} className="min-h-[40px] rounded-full border border-line px-4 text-sm text-ink hover:bg-stone">
               Отклонить
             </button>
           </div>
@@ -128,10 +128,10 @@ export function CookieBanner({ onPolicy }: { onPolicy: () => void }) {
 export function MobileBar() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-px border-t border-line bg-line pb-[env(safe-area-inset-bottom)] md:hidden">
-      <a href={SITE.phoneHref} className="flex min-h-[60px] items-center justify-center gap-2 bg-pine text-[15px] font-medium text-ivory">
+      <a href={SITE.phoneHref} className="flex min-h-[60px] items-center justify-center gap-2 bg-oak text-[15px] font-semibold text-white">
         <Phone strokeWidth={1.5} className="h-5 w-5" /> Позвонить
       </a>
-      <a href="#calculator" className="flex min-h-[60px] items-center justify-center gap-2 bg-ivory/95 text-[15px] font-medium text-ink backdrop-blur-md">
+      <a href="#calculator" className="flex min-h-[60px] items-center justify-center gap-2 bg-sun text-[15px] font-semibold text-ink">
         <Calculator strokeWidth={1.5} className="h-5 w-5" /> Рассчитать цену
       </a>
     </div>

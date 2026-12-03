@@ -7,9 +7,9 @@ export function Footer({ onPolicy }: { onPolicy: (t: 'policy' | 'consent') => vo
       <Wrap>
         <div className="grid gap-10 border-b border-ivory/15 pb-10 md:grid-cols-3">
           <div>
-            <p className="text-[19px] font-bold tracking-[0.14em] text-ivory">ДАВЫДОВ</p>
+            <p className="text-[19px] font-bold tracking-[0.14em] text-sun">ДАВЫДОВ</p>
             <p className="mt-1 text-sm">установка дверей · СПб и ЛО</p>
-            <a href={SITE.phoneHref} className="mt-5 block text-lg tabular-nums text-ivory hover:text-[#C9A27E]">
+            <a href={SITE.phoneHref} className="mt-5 block text-lg tabular-nums text-ivory hover:text-sun">
               {SITE.phoneDisplay}
             </a>
           </div>

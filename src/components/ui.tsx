@@ -8,8 +8,8 @@ export function Wrap({ children, className = '' }: { children: ReactNode; classN
 
 export function SectionHead({ kicker, title, text }: { kicker: string; title: ReactNode; text?: ReactNode }) {
   return (
-    <div className="mb-10 grid gap-4 border-t border-line pt-6 md:mb-14 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10">
-      <p className="font-serif text-xl italic text-oak">{kicker}</p>
+    <div className="mb-8 grid gap-4 md:mb-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10">
+      <p className="h-fit w-fit self-start whitespace-nowrap rounded-full bg-ink px-3 py-1 text-sm font-medium text-sun">{kicker}</p>
       <div>
         <h2 className="text-[clamp(1.9rem,4vw,3rem)] font-semibold leading-[1.05] tracking-tightest text-ink">{title}</h2>
         {text && <p className="mt-4 max-w-[60ch] text-[17px] leading-relaxed text-muted">{text}</p>}
@@ -37,7 +37,7 @@ export function Consent({
         required
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer accent-pine"
+        className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer accent-oak"
       />
       <label htmlFor={id} className="cursor-pointer">
         Я даю согласие на обработку моих персональных данных в соответствии с{' '}
@@ -76,10 +76,10 @@ export function Portrait({ className = '', compact = false }: { className?: stri
 }
 
 export const btn = {
-  dark: 'inline-flex min-h-[48px] items-center justify-center gap-2 bg-pine px-6 text-[15px] font-medium text-ivory transition-colors hover:bg-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-oak disabled:cursor-not-allowed disabled:opacity-40',
-  oak: 'inline-flex min-h-[48px] items-center justify-center gap-2 bg-oak px-6 text-[15px] font-medium text-white transition-colors hover:bg-oak-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine disabled:cursor-not-allowed disabled:opacity-40',
-  line: 'inline-flex min-h-[48px] items-center justify-center gap-2 border border-ink/80 px-6 text-[15px] font-medium text-ink transition-colors hover:bg-ink hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-oak',
+  dark: 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-oak px-6 text-[15px] font-semibold text-white transition-colors hover:bg-oak-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink disabled:cursor-not-allowed disabled:opacity-40',
+  oak: 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-sun px-6 text-[15px] font-semibold text-ink transition-colors hover:bg-[#F5B000] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-40',
+  line: 'inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border-2 border-ink px-6 text-[15px] font-medium text-ink transition-colors hover:bg-ink hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-oak',
 }
 
 export const inputCls =
-  'w-full border border-line bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 focus:border-oak focus:outline-none focus:ring-1 focus:ring-oak'
+  'w-full rounded-xl border-2 border-line bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 focus:border-oak focus:outline-none focus:ring-1 focus:ring-oak'
